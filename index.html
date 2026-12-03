@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ribeiro &amp; Silva Advogados | Direito previdenciário e INSS em Brasília</title>
+  <meta name="description" content="Aposentadorias, BPC/LOAS, auxílios, pensão por morte, salário-maternidade e revisões no INSS. Escritório especializado em direito previdenciário em Taguatinga, Brasília/DF, com atendimento em todo o Brasil e no exterior.">
+  <meta name="theme-color" content="#15100C">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ CABEÇALHO ============ -->
+<header class="topo" id="topo">
+  <div class="progresso" aria-hidden="true"><span id="progresso"></span></div>
+  <div class="topo__in">
+    <a href="#inicio" class="marca" aria-label="Ribeiro & Silva Advogados, página inicial">
+      <img src="https://static.wixstatic.com/media/2227d3_fe122665d480415b923bc2237bb98257~mv2.png/v1/crop/x_0,y_175,w_1050,h_249/fill/w_632,h_150,al_c,q_90,enc_auto/logo-ribeiro-silva.png" alt="Ribeiro & Silva Advogados" width="316" height="75">
+    </a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#situacoes">Benefícios</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#escritorio">O escritório</a>
+      <a href="#socios">Sócios</a>
+      <a href="#artigos">Artigos</a>
+      <a href="#visita">Contato</a>
+    </nav>
+    <button class="btn btn--ouro btn--sm topo__cta" data-abrir-wpp>Falar no WhatsApp</button>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero__texto">
+    <p class="hero__lugar">Advocacia previdenciária em Brasília</p>
+    <h1 class="hero__titulo">Cada ano que você trabalhou conta.</h1>
+    <p class="hero__sub">Aposentadorias, BPC/LOAS, auxílios, pensões e revisões no INSS. Atendimento presencial em Taguatinga e pelo WhatsApp para todo o Brasil e para quem mora no exterior.</p>
+    <div class="hero__acoes">
+      <button class="btn btn--ouro" data-abrir-wpp>Conversar com a equipe</button>
+      <a class="btn btn--linha" href="#situacoes">Ver qual benefício se aplica a mim</a>
+    </div>
+  </div>
+
+  <figure class="hero__foto">
+    <img src="https://static.wixstatic.com/media/2227d3_90e41ccb33824f41b40b4d1778f1bcd1~mv2.jpg/v1/fit/w_2200,h_2200,q_88,enc_auto/equipe-ribeiro-silva.jpg"
+         alt="Equipe da Ribeiro & Silva Advogados reunida em frente ao escritório em Taguatinga" fetchpriority="high">
+    <div class="ripado" id="ripado" aria-hidden="true"></div>
+    <figcaption>A equipe da Ribeiro &amp; Silva em frente ao escritório, em Taguatinga Norte.</figcaption>
+  </figure>
+
+  <div class="regua" aria-hidden="true">
+    <p class="regua__legenda">Cada traço é um ano de contribuição. Nenhum deles deveria ficar de fora da sua aposentadoria.</p>
+    <div class="regua__trilho" id="regua"></div>
+  </div>
+</section>
+
+<!-- ============ FAIXA EM MOVIMENTO ============ -->
+<div class="faixa" aria-hidden="true">
+  <div class="faixa__trilho" id="faixa">
+    <span>Aposentadoria por idade</span><i></i><span class="faixa__vaz">BPC/LOAS</span><i></i><span>Auxílio-doença</span><i></i><span class="faixa__vaz">Pensão por morte</span><i></i><span>Salário-maternidade</span><i></i><span class="faixa__vaz">Aposentadoria rural</span><i></i><span>Aposentadoria especial</span><i></i><span class="faixa__vaz">Revisão de benefício</span><i></i><span>Planejamento previdenciário</span><i></i><span class="faixa__vaz">Auxílio-acidente</span><i></i>
+  </div>
+</div>
+
+<!-- ============ SITUAÇÕES / BENEFÍCIOS ============ -->
+<section class="situacoes marmore" id="situacoes">
+  <div class="wrap">
+    <header class="cabeca">
+      <h2 class="titulo-2">Qual é a sua situação hoje?</h2>
+      <p class="lead">Escolha a frase que mais se parece com o seu momento. Mostramos quais benefícios do INSS podem se aplicar ao seu caso.</p>
+    </header>
+
+    <div class="seletor">
+      <div class="seletor__lado">
+        <div class="seletor__lista" role="tablist" aria-label="Situações" id="listaSituacoes"></div>
+
+        <aside class="seletor__outro">
+          <p class="seletor__outro-titulo">Não encontrou a sua situação?</p>
+          <p>Cada caso tem detalhes próprios. Conte o que está acontecendo e a equipe indica o caminho, sem compromisso.</p>
+          <button class="btn btn--escuro-linha" data-abrir-wpp>Contar o meu caso</button>
+        </aside>
+      </div>
+
+      <article class="seletor__painel" role="tabpanel" id="painelSituacao" aria-live="polite">
+        <figure class="painel__foto">
+          <img id="painelImg" src="" alt="">
+        </figure>
+        <div class="painel__corpo">
+          <h3 class="painel__titulo" id="painelTitulo"></h3>
+          <p class="painel__texto" id="painelTexto"></p>
+          <ul class="painel__beneficios" id="painelBeneficios"></ul>
+          <button class="btn btn--escuro" id="painelCta">Falar sobre o meu caso</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section class="processo" id="como-funciona">
+  <div class="wrap">
+    <header class="cabeca cabeca--claro">
+      <h2 class="titulo-2">Do primeiro contato até o benefício na conta</h2>
+      <p class="lead">Você não precisa entender de INSS. Precisa saber em que etapa o seu caso está, e isso a gente conta para você.</p>
+    </header>
+
+    <ol class="etapas" id="etapas">
+      <li>
+        <span class="etapas__n">1</span>
+        <h3>Conversa inicial</h3>
+        <p>Você conta a sua história pelo WhatsApp, por telefone ou aqui no escritório. Sem compromisso.</p>
+      </li>
+      <li>
+        <span class="etapas__n">2</span>
+        <h3>Análise do CNIS e dos documentos</h3>
+        <p>Conferimos o extrato de contribuições, carteiras de trabalho, laudos e provas. É aqui que aparecem os anos esquecidos.</p>
+      </li>
+      <li>
+        <span class="etapas__n">3</span>
+        <h3>Pedido no INSS ou na Justiça</h3>
+        <p>Escolhemos o caminho mais seguro para o seu caso: requerimento administrativo, recurso ou ação judicial.</p>
+      </li>
+      <li>
+        <span class="etapas__n">4</span>
+        <h3>Acompanhamento até o pagamento</h3>
+        <p>Você recebe notícias do processo e sabe o que está acontecendo, até o benefício começar a ser pago.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ NEGADO ============ -->
+<section class="negado" id="negado">
+  <div class="wrap negado__grid">
+    <div>
+      <h2 class="titulo-2">O INSS negou o seu pedido? Ainda dá para recorrer.</h2>
+    </div>
+    <div class="negado__texto">
+      <p>Muitas negativas acontecem por falta de um documento, por um vínculo de trabalho que não aparece no CNIS ou por uma perícia mal avaliada. Traga a carta do INSS: analisamos o motivo e dizemos com clareza o que pode ser feito.</p>
+      <p class="negado__prazo">O prazo para o recurso administrativo é de 30 dias a partir da ciência da decisão. Não deixe para depois.</p>
+      <ul class="negado__caminhos">
+        <li>Recurso administrativo</li>
+        <li>Ação judicial</li>
+        <li>Revisão do valor do benefício</li>
+      </ul>
+      <button class="btn btn--ouro" data-abrir-wpp data-situacao="negado">Quero analisar a minha negativa</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESCRITÓRIO ============ -->
+<section class="escritorio marmore" id="escritorio">
+  <div class="wrap escritorio__grid">
+    <div class="escritorio__texto">
+      <h2 class="titulo-2">Cuidando de pessoas, protegendo direitos.</h2>
+      <p class="lead">A Ribeiro &amp; Silva é um escritório especializado em direito previdenciário, em Taguatinga Norte, no Distrito Federal.</p>
+      <p>Ao longo dos anos, conhecemos milhares de histórias: trabalhadores que precisaram parar por doença ou acidente, mães lutando pelos direitos dos filhos, famílias enfrentando perdas, gente que contribuiu a vida inteira e quer se aposentar com segurança.</p>
+      <p>Hoje somos uma equipe de cerca de 40 pessoas. Atendemos no escritório, pelo telefone e pelo WhatsApp, na via administrativa e na judicial, com o mesmo cuidado em cada etapa.</p>
+
+      <dl class="numeros">
+        <div><dt><span data-conta="66.9" data-casas="1">66,9</span> mil</dt><dd>pessoas acompanham a R&amp;S no Instagram</dd></div>
+        <div><dt><span data-conta="40">40</span></dt><dd>profissionais, aproximadamente, cuidando dos casos</dd></div>
+        <div><dt><span data-conta="120">120</span></dt><dd>conteúdos publicados explicando a previdência sem juridiquês</dd></div>
+      </dl>
+
+    </div>
+
+    <div class="escritorio__fotos">
+      <figure class="foto-alta">
+        <img src="https://static.wixstatic.com/media/2227d3_113c8b10419a413eb2577e8a5c2ff112~mv2.jpg/v1/fill/w_1100,h_1460,al_c,q_88,enc_auto/recepcao.jpg" alt="Recepção do escritório com parede de madeira ripada e balcão de mármore" loading="lazy">
+      </figure>
+      <figure class="foto-baixa">
+        <img src="https://static.wixstatic.com/media/2227d3_43f60c94805843fc80712b01aa2d7fe1~mv2.jpg/v1/fill/w_900,h_1100,al_c,q_88,enc_auto/atendimento.jpg" alt="Sala de atendimento do escritório" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SÓCIOS ============ -->
+<section class="lideranca" id="socios">
+  <div class="wrap lideranca__grid">
+    <div class="lideranca__texto">
+      <h2 class="titulo-2">Quem está à frente da Ribeiro &amp; Silva</h2>
+      <p class="lead">Os sócios-fundadores acompanham de perto a estratégia dos casos, com atuação dedicada ao direito previdenciário e uma abordagem personalizada e humanizada.</p>
+      <blockquote class="missao">
+        <p>Cuidar de cada direito com respeito, empatia e compromisso.</p>
+        <footer>A missão do escritório</footer>
+      </blockquote>
+      <button class="btn btn--escuro" data-abrir-wpp>Agendar uma conversa</button>
+    </div>
+
+    <div class="socios">
+      <figure class="socio">
+        <img src="https://static.wixstatic.com/media/2227d3_8f8e988cdff84f3e97cffbbda3aadb01~mv2.png/v1/fill/w_860,h_1075,al_t,q_88,enc_auto/natalia-ribeiro.png" alt="Natália Ribeiro da Silva no escritório" loading="lazy">
+        <figcaption><strong>Natália Ribeiro da Silva</strong><span>Advogada e sócia-fundadora</span></figcaption>
+      </figure>
+      <figure class="socio">
+        <img src="https://static.wixstatic.com/media/2227d3_6630f3b89bfd40259205965744eb6105~mv2.png/v1/fill/w_860,h_1075,al_t,q_88,enc_auto/emanoel-silva.png" alt="Emanoel Lucimar da Silva no escritório" loading="lazy">
+        <figcaption><strong>Emanoel Lucimar da Silva</strong><span>Advogado e sócio-fundador</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEPOIMENTO + GOLPE ============ -->
+<section class="confianca">
+  <div class="wrap confianca__grid">
+    <figure class="depoimento">
+      <blockquote>
+        <p>Equipe muito eficiente, com um profissionalismo exemplar, mas com tratamento humanizado. Quando vamos lá, somos tão bem acolhidos que nos sentimos em família.</p>
+      </blockquote>
+      <figcaption>
+        <strong>Nice Pio</strong>, em avaliação no Google. O Dr. Emanoel cuidou da aposentadoria do marido dela e, depois, da dela.
+      </figcaption>
+      <a class="link-ouro" href="https://g.co/kgs/xHKk8N4" target="_blank" rel="noopener">Ler as avaliações no Google</a>
+    </figure>
+
+    <aside class="golpe" aria-labelledby="golpeTitulo">
+      <svg class="golpe__icone" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L36 10 V20 C36 29 29 35 20 37 C11 35 4 29 4 20 V10 Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 12 V22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="20" cy="27.5" r="1.6" fill="currentColor"/></svg>
+      <h3 id="golpeTitulo">Atenção ao golpe do falso advogado</h3>
+      <p>A Ribeiro &amp; Silva <strong>nunca</strong> pede Pix, depósito ou dados bancários para liberar valores do INSS. Também não fazemos videochamada pedindo para você compartilhar a tela do celular.</p>
+      <p>Recebeu um contato estranho em nosso nome? Confirme antes pelo <a href="tel:+556132573090">(61) 3257-3090</a>.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ ARTIGOS ============ -->
+<section class="artigos marmore" id="artigos">
+  <div class="wrap">
+    <header class="cabeca cabeca--linha">
+      <h2 class="titulo-2">Previdência explicada para a vida real</h2>
+      <p class="lead">Textos curtos sobre as dúvidas que mais chegam ao escritório. Também publicamos no Instagram, onde mais de 66 mil pessoas acompanham.</p>
+    </header>
+    <ul class="lista-artigos">
+      <li>
+        <a href="https://www.ribeiroesilvadvogados.com/blog" target="_blank" rel="noopener">
+          <span class="art__tema">Pensão por morte</span>
+          <span class="art__titulo">Quem recebe auxílio-acidente deixa pensão por morte para a família?</span>
+          <span class="art__resumo">Não é automático, mas a família pode ter direito. Entenda como funciona.</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.ribeiroesilvadvogados.com/blog" target="_blank" rel="noopener">
+          <span class="art__tema">Aposentados</span>
+          <span class="art__titulo">Prova de vida do INSS: entenda como funciona</span>
+          <span class="art__resumo">O que mudou, quem precisa fazer e como evitar o bloqueio do benefício.</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.ribeiroesilvadvogados.com/blog" target="_blank" rel="noopener">
+          <span class="art__tema">BPC/LOAS</span>
+          <span class="art__titulo">É possível receber dois benefícios assistenciais na mesma casa?</span>
+          <span class="art__resumo">Como o INSS calcula a renda da família e quando dois BPCs são possíveis.</span>
+        </a>
+      </li>
+    </ul>
+    <div class="artigos__mais">
+      <a class="btn btn--escuro-linha" href="https://www.ribeiroesilvadvogados.com/blog" target="_blank" rel="noopener">Ler todos os artigos</a>
+      <a class="btn btn--escuro-linha" href="https://www.instagram.com/ribeiroesilvadvogados/" target="_blank" rel="noopener">Seguir no Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISITA / CONTATO ============ -->
+<section class="visita" id="visita">
+  <div class="wrap visita__grid">
+    <div class="visita__texto">
+      <h2 class="titulo-2">Faça uma visita ao escritório</h2>
+      <p class="lead">Se preferir conversar pessoalmente, venha até Taguatinga Norte. Agende pelo WhatsApp para ser atendido sem espera.</p>
+
+      <dl class="contatos">
+        <div><dt>Endereço</dt><dd>QNE 31, nº 31, Taguatinga Norte<br>Brasília/DF, 72125-310</dd></div>
+        <div><dt>Telefone</dt><dd><a href="tel:+556132573090">(61) 3257-3090</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="#" data-abrir-wpp>(61) 98455-1107</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:ribeirosadvogadosbsb@gmail.com">ribeirosadvogadosbsb@gmail.com</a></dd></div>
+      </dl>
+
+      <div class="visita__acoes">
+        <button class="btn btn--ouro" data-abrir-wpp>Agendar pelo WhatsApp</button>
+        <a class="btn btn--linha" href="https://g.co/kgs/5Gzhnxt" target="_blank" rel="noopener">Abrir no Google Maps</a>
+      </div>
+    </div>
+    <div class="mapa">
+      <iframe title="Mapa: Ribeiro & Silva Advogados, QNE 31, Taguatinga Norte" loading="lazy"
+        src="https://www.google.com/maps?q=Ribeiro+e+Silva+Advogados+QNE+31+Taguatinga+Norte+Bras%C3%ADlia&output=embed"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer class="rodape">
+  <div class="wrap rodape__grid">
+    <div>
+      <img class="rodape__logo" src="https://static.wixstatic.com/media/2227d3_fe122665d480415b923bc2237bb98257~mv2.png/v1/crop/x_0,y_175,w_1050,h_249/fill/w_632,h_150,al_c,q_90,enc_auto/logo-ribeiro-silva.png" alt="Ribeiro & Silva Advogados" width="240" height="57" loading="lazy">
+      <p>Direito previdenciário em Brasília, com atendimento em todo o Brasil e no exterior.</p>
+    </div>
+    <nav aria-label="Redes sociais" class="rodape__redes">
+      <a href="https://www.instagram.com/ribeiroesilvadvogados/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/ribeiroesilvadvogados/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.linkedin.com/company/ribeiro-silva-advogados" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.tiktok.com/@ribeiroesilvadvogados" target="_blank" rel="noopener">TikTok</a>
+    </nav>
+  </div>
+  <div class="wrap rodape__legal">
+    <p>© <span id="ano">2026</span> Ribeiro Silva Sociedade Individual de Advocacia. CNPJ 49.522.341/0001-16.</p>
+    <p>Conteúdo informativo, em conformidade com o Código de Ética e as normas de publicidade da OAB. Não garantimos resultados: cada caso é analisado individualmente.</p>
+  </div>
+</footer>
+
+<!-- ============ BOTÃO FLUTUANTE ============ -->
+<button class="wpp-flutuante" data-abrir-wpp aria-label="Falar com a equipe pelo WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3C9.07 3 3.4 8.66 3.4 15.63c0 2.23.58 4.4 1.69 6.32L3.3 28.5l6.72-1.76a12.6 12.6 0 0 0 6.02 1.53h.01c6.97 0 12.64-5.66 12.64-12.63S23.01 3 16.04 3Zm0 23.1h-.01a10.5 10.5 0 0 1-5.35-1.47l-.38-.23-3.99 1.05 1.06-3.89-.25-.4a10.45 10.45 0 0 1-1.6-5.53c0-5.8 4.72-10.5 10.53-10.5 5.8 0 10.51 4.71 10.51 10.51 0 5.8-4.72 10.46-10.52 10.46Zm5.77-7.86c-.32-.16-1.87-.92-2.16-1.03-.29-.1-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.18.21-.37.24-.69.08-.32-.16-1.33-.49-2.54-1.56-.94-.84-1.57-1.87-1.75-2.19-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.62 0 1.55 1.13 3.04 1.29 3.25.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.76.24 1.44.21 1.99.13.61-.09 1.87-.76 2.13-1.5.26-.74.26-1.37.18-1.5-.08-.13-.29-.21-.61-.37Z"/></svg>
+  <span>Fale com a equipe</span>
+</button>
+
+<!-- ============ POPUP DE QUALIFICAÇÃO ============ -->
+<dialog class="modal" id="modalWpp" aria-labelledby="modalTitulo">
+  <form class="modal__caixa" id="formWpp" method="dialog" novalidate>
+    <header class="modal__topo">
+      <div class="modal__progresso" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <p class="modal__passo" id="modalPasso">Etapa 1 de 4</p>
+      <button type="button" class="modal__fechar" id="modalFechar" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <!-- Etapa 1 -->
+    <fieldset class="etapa" data-etapa="1">
+      <legend id="modalTitulo" class="modal__titulo">Sobre o que você quer conversar?</legend>
+      <p class="modal__ajuda">Assim a gente já encaminha você para quem cuida desse tipo de caso.</p>
+      <div class="opcoes" data-campo="assunto">
+        <label><input type="radio" name="assunto" value="Aposentadoria" data-key="aposentar"><span>Aposentadoria</span></label>
+        <label><input type="radio" name="assunto" value="Auxílio-doença ou acidente" data-key="doenca"><span>Auxílio por doença ou acidente</span></label>
+        <label><input type="radio" name="assunto" value="Aposentadoria especial" data-key="especial"><span>Trabalho com risco ou insalubridade</span></label>
+        <label><input type="radio" name="assunto" value="BPC/LOAS" data-key="bpc"><span>BPC/LOAS</span></label>
+        <label><input type="radio" name="assunto" value="Pensão por morte" data-key="pensao"><span>Pensão por morte</span></label>
+        <label><input type="radio" name="assunto" value="Aposentadoria rural" data-key="rural"><span>Trabalho rural</span></label>
+        <label><input type="radio" name="assunto" value="Salário-maternidade" data-key="maternidade"><span>Salário-maternidade</span></label>
+        <label><input type="radio" name="assunto" value="Benefício negado, cortado ou revisão" data-key="negado"><span>Benefício negado, cortado ou revisão</span></label>
+        <label><input type="radio" name="assunto" value="Outro assunto" data-key="outro"><span>Outro assunto</span></label>
+      </div>
+    </fieldset>
+
+    <!-- Etapa 2 -->
+    <fieldset class="etapa" data-etapa="2" hidden>
+      <legend class="modal__titulo">Você já fez algum pedido no INSS?</legend>
+      <p class="modal__ajuda">Não tem problema se ainda não fez. É só para entendermos em que ponto você está.</p>
+      <div class="opcoes opcoes--coluna" data-campo="inss">
+        <label><input type="radio" name="inss" value="Ainda não fiz pedido"><span>Ainda não fiz pedido</span></label>
+        <label><input type="radio" name="inss" value="Fiz o pedido e está em análise"><span>Fiz e está em análise</span></label>
+        <label><input type="radio" name="inss" value="O pedido foi negado"><span>O pedido foi negado</span></label>
+        <label><input type="radio" name="inss" value="Recebo benefício e quero revisar ou foi cortado"><span>Já recebo, mas foi cortado ou quero revisar</span></label>
+      </div>
+    </fieldset>
+
+    <!-- Etapa 3 -->
+    <fieldset class="etapa" data-etapa="3" hidden>
+      <legend class="modal__titulo">Um pouco sobre você</legend>
+      <p class="modal__subtitulo">Qual é a sua idade?</p>
+      <div class="opcoes opcoes--linha" data-campo="idade">
+        <label><input type="radio" name="idade" value="Até 40 anos"><span>Até 40</span></label>
+        <label><input type="radio" name="idade" value="41 a 54 anos"><span>41 a 54</span></label>
+        <label><input type="radio" name="idade" value="55 a 64 anos"><span>55 a 64</span></label>
+        <label><input type="radio" name="idade" value="65 anos ou mais"><span>65 ou mais</span></label>
+      </div>
+      <p class="modal__subtitulo">Onde você mora?</p>
+      <div class="opcoes opcoes--linha" data-campo="local">
+        <label><input type="radio" name="local" value="DF e entorno"><span>DF e entorno</span></label>
+        <label><input type="radio" name="local" value="Outro estado"><span>Outro estado</span></label>
+        <label><input type="radio" name="local" value="Fora do Brasil"><span>Fora do Brasil</span></label>
+      </div>
+    </fieldset>
+
+    <!-- Etapa 4 -->
+    <fieldset class="etapa" data-etapa="4" hidden>
+      <legend class="modal__titulo">Como podemos chamar você?</legend>
+      <p class="modal__ajuda">Vamos abrir o WhatsApp com uma mensagem pronta. Você revisa e envia.</p>
+      <label class="campo">
+        <span>Seu nome</span>
+        <input type="text" name="nome" id="campoNome" autocomplete="name" required placeholder="Ex.: Maria da Silva">
+        <small class="campo__erro" id="erroNome" hidden>Escreva o seu nome para continuar.</small>
+      </label>
+      <p class="modal__subtitulo">Melhor horário para falarmos</p>
+      <div class="opcoes opcoes--linha" data-campo="horario">
+        <label><input type="radio" name="horario" value="Manhã"><span>Manhã</span></label>
+        <label><input type="radio" name="horario" value="Tarde"><span>Tarde</span></label>
+        <label><input type="radio" name="horario" value="Qualquer horário" checked><span>Qualquer horário</span></label>
+      </div>
+      <div class="resumo" id="resumo"></div>
+      <p class="modal__lgpd">Seus dados são usados só para este atendimento, de acordo com a LGPD.</p>
+    </fieldset>
+
+    <!-- Tela final: fica salva caso a pessoa feche sem querer -->
+    <section class="final" id="telaFinal" hidden aria-labelledby="finalTitulo">
+      <div class="final__check" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"/><path d="M19 33.5 28 42 46 23"/></svg>
+      </div>
+      <h2 class="modal__titulo" id="finalTitulo">Pronto! Seu atendimento foi iniciado.</h2>
+      <p class="modal__ajuda" id="finalAjuda">Abrimos o WhatsApp com a sua mensagem. Se a conversa não abriu ou você fechou sem querer, toque em “Voltar para o WhatsApp”.</p>
+
+      <div class="diagnostico">
+        <p class="diagnostico__rotulo">Seu pré-diagnóstico</p>
+        <h3 class="diagnostico__titulo" id="diagTitulo"></h3>
+        <p id="diagTexto"></p>
+        <ul class="diagnostico__lista" id="diagLista"></ul>
+        <p class="diagnostico__proximo" id="diagProximo"></p>
+      </div>
+      <p class="modal__lgpd">Orientação inicial com base nas suas respostas. Não substitui a análise do advogado.</p>
+    </section>
+
+    <footer class="modal__rodape" id="rodapeEtapas">
+      <button type="button" class="btn btn--texto" id="btnVoltar" hidden>Voltar</button>
+      <button type="button" class="btn btn--ouro" id="btnAvancar" disabled>Continuar</button>
+    </footer>
+    <footer class="modal__rodape modal__rodape--final" id="rodapeFinal" hidden>
+      <button type="button" class="btn btn--linha" id="btnRefazer">Refazer formulário</button>
+      <button type="button" class="btn btn--ouro" id="btnVoltarWpp">
+        <svg viewBox="0 0 32 32" aria-hidden="true" width="20" height="20"><path fill="currentColor" d="M16.04 3C9.07 3 3.4 8.66 3.4 15.63c0 2.23.58 4.4 1.69 6.32L3.3 28.5l6.72-1.76a12.6 12.6 0 0 0 6.02 1.53h.01c6.97 0 12.64-5.66 12.64-12.63S23.01 3 16.04 3Zm5.77 16.24c-.32-.16-1.87-.92-2.16-1.03-.29-.1-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.18.21-.37.24-.69.08-.32-.16-1.33-.49-2.54-1.56-.94-.84-1.57-1.87-1.75-2.19-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.62 0 1.55 1.13 3.04 1.29 3.25.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.76.24 1.44.21 1.99.13.61-.09 1.87-.76 2.13-1.5.26-.74.26-1.37.18-1.5-.08-.13-.29-.21-.61-.37Z"/></svg>
+        Voltar para o WhatsApp
+      </button>
+    </footer>
+  </form>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
